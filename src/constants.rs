@@ -1,5 +1,6 @@
 use crate::{Anchor2D, HorizontalAnchor, VerticalAnchor, VerticalAnchorContext, VerticalAnchorValue};
 
+/// Left Graphics Top
 pub const LGT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -8,6 +9,7 @@ pub const LGT: Anchor2D = Anchor2D {
     },
 };
 
+/// Left Math Top
 pub const LMT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -16,6 +18,7 @@ pub const LMT: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Graphics Top
 pub const CGT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -24,6 +27,7 @@ pub const CGT: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Math Top
 pub const CMT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -32,6 +36,7 @@ pub const CMT: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Graphics Top
 pub const RGT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
@@ -40,6 +45,7 @@ pub const RGT: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Math Top
 pub const RMT: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
@@ -48,6 +54,7 @@ pub const RMT: Anchor2D = Anchor2D {
     },
 };
 
+/// Left Graphics Center
 pub const LGC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -56,6 +63,7 @@ pub const LGC: Anchor2D = Anchor2D {
     },
 };
 
+/// Left Math Center
 pub const LMC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -64,6 +72,7 @@ pub const LMC: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Graphics Center
 pub const CGC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -72,6 +81,7 @@ pub const CGC: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Math Center
 pub const CMC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -80,6 +90,7 @@ pub const CMC: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Graphics Center
 pub const RGC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
@@ -88,6 +99,7 @@ pub const RGC: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Math Center
 pub const RMC: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
@@ -96,6 +108,7 @@ pub const RMC: Anchor2D = Anchor2D {
     },
 };
 
+/// Left Graphics Bottom
 pub const LGB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -104,6 +117,7 @@ pub const LGB: Anchor2D = Anchor2D {
     },
 };
 
+/// Left Math Bottom
 pub const LMB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Left,
     vertical: VerticalAnchor {
@@ -112,6 +126,7 @@ pub const LMB: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Graphics Bottom
 pub const CGB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -120,6 +135,7 @@ pub const CGB: Anchor2D = Anchor2D {
     },
 };
 
+/// Center Math Bottom
 pub const CMB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Center,
     vertical: VerticalAnchor {
@@ -128,6 +144,7 @@ pub const CMB: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Graphics Bottom
 pub const RGB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
@@ -136,6 +153,7 @@ pub const RGB: Anchor2D = Anchor2D {
     },
 };
 
+/// Right Math Bottom
 pub const RMB: Anchor2D = Anchor2D {
     horizontal: HorizontalAnchor::Right,
     vertical: VerticalAnchor {
