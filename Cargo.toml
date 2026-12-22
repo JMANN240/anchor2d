@@ -2,10 +2,10 @@
 name = "anchor2d"
 description = "A simple anchoring library"
 license = "MIT OR Apache-2.0"
-version = "0.1.14"
+version = "0.1.15"
 edition = "2024"
 repository = "https://github.com/JMANN240/anchor2d"
 
 [dependencies]
-glam = "0.33.2"
+glam = "0.34.4"
 serde = { version = "1.0.230", features = ["derive"] }
