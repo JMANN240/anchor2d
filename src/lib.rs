@@ -3,8 +3,9 @@ use glam::{DVec2, FloatExt, dvec2};
 mod constants;
 
 pub use constants::*;
+use serde::{Deserialize, Serialize};
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Anchor2D {
     horizontal: HorizontalAnchor,
     vertical: VerticalAnchor,
@@ -53,7 +54,7 @@ trait Anchor {
     }
 }
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum HorizontalAnchor {
     Left,
     Center,
@@ -70,7 +71,7 @@ impl Anchor for HorizontalAnchor {
     }
 }
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct VerticalAnchor {
     context: VerticalAnchorContext,
     value: VerticalAnchorValue,
@@ -96,7 +97,7 @@ impl Anchor for VerticalAnchor {
     }
 }
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum VerticalAnchorContext {
     Math,
     Graphics,
@@ -114,7 +115,7 @@ impl VerticalAnchorContext {
     }
 }
 
-#[derive(Debug, Clone, Copy)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum VerticalAnchorValue {
     Top,
     Center,
